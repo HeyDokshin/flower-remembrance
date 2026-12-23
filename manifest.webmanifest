@@ -1,7 +1,7 @@
 {
   "name": "Flower Remembrance",
   "short_name": "Remembrance",
-  "description": "One generative flower for every person killed or injured in the Barič explosions, Serbia, 12 December 2026.",
+  "description": "One generative flower for every person deceased or injured in the Barič explosions, Serbia, 12 December 2026.",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",

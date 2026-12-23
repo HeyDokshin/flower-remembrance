@@ -2,7 +2,7 @@
 
 <img src="icons/icon-512.png" width="96" alt="White flower on a black background">
 
-A generative memorial. Every flower on the screen stands for one person killed or injured in the explosions at the Prva Iskra plant in Barič, near Belgrade, Serbia, on 12 December 2026.
+A generative memorial. Every flower on the screen stands for one person deceased or injured in the explosions at the Prva Iskra plant in Barič, near Belgrade, Serbia, on 12 December 2026.
 
 **Open it:** https://heydokshin.github.io/flower-remembrance/
 
