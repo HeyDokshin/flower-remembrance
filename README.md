@@ -12,7 +12,7 @@ There is no text on the canvas. The numbers are carried only by the flowers.
 
 | Flowers | Who they stand for | Count on 22 Dec 2026 |
 |---|---|---|
-| Largest, white | people who were killed | 20 |
+| Largest, white | deceased | 20 |
 | Medium, red (poppies, roses, dahlias) | injured people who were hospitalised | 240 |
 | Smaller, mixed wildflowers | other injured people | 1,532 |
 
